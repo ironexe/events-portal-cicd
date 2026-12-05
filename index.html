@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover and explore upcoming events near you.">
+    <title>Evently — Discover Events</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Evently<span>.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#events">Explore Events</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#events" class="nav-button">Discover Events</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR NEXT EXPERIENCE STARTS HERE</span>
+                <h1>Discover events.<br>Make <span>memories.</span></h1>
+                <p>
+                    Find exciting events, connect with people,
+                    and discover experiences worth remembering.
+                </p>
+                <a href="#events" class="primary-button">Explore Events →</a>
+            </div>
+
+            <div class="hero-decoration">
+                <div class="floating-card">
+                    <span>✦</span>
+                    <div>
+                        <strong>Discover something new</strong>
+                        <small>Experiences are waiting for you</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="events-section" id="events">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">WHAT'S HAPPENING</span>
+                    <h2>Upcoming Events</h2>
+                    <p>Find your next unforgettable experience.</p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search events..."
+                    aria-label="Search events"
+                >
+
+                <select id="categoryFilter" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
+                    <option value="Technology">Technology</option>
+                    <option value="Music">Music</option>
+                    <option value="Business">Business</option>
+                    <option value="Art">Art</option>
+                </select>
+            </div>
+
+            <div id="eventsContainer" class="events-grid">
+                <!-- Events are generated using JavaScript -->
+            </div>
+
+            <p id="noEvents" class="empty-message" hidden>
+                No events found. Try another search.
+            </p>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>Every event tells a story.</h2>
+            <p>
+                Evently helps you discover experiences,
+                meet new people, and make every moment count.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">Evently<span>.</span></a>
+        <p>© 2026 Evently. All rights reserved.</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

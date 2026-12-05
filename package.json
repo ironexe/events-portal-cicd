@@ -1,0 +1,13 @@
+
+{
+  "name": "events-portal-cicd",
+  "version": "1.0.0",
+  "description": "Events portal with automated CI/CD pipeline",
+  "main": "js/app.js",
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "keywords": ["events", "portal", "cicd"],
+  "author": "Achraf Ait Damnat",
+  "license": "MIT"
+}
