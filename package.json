@@ -5,7 +5,8 @@
   "description": "Events portal with automated CI/CD pipeline",
   "main": "js/app.js",
   "scripts": {
-    "test": "node tests/test.js"
+    "test": "node tests/test.js",
+    "build": "echo \"Static site: no build required\""
   },
   "keywords": ["events", "portal", "cicd"],
   "author": "Achraf Ait Damnat",
